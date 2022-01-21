@@ -18,4 +18,3 @@ Within this framework, you can then create, compare, analyze, save, and visualiz
 Giving you the options to have an automated self-defined "performance test" of performance-critical parts of your application allows you to spot performance degradations more early within the software development life cycle allowing you to deliver a more performant end product to your users.
 
 
-
