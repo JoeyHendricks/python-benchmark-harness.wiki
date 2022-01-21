@@ -12,7 +12,11 @@
 
 A [microbenchmark](https://link.springer.com/referenceworkentry/10.1007%2F978-3-319-77525-8_111#:~:text=Definitions,operations%2C%20bandwidth%2C%20or%20latency.) 
 is an act of testing the performance of a framework, algorithm, routine, or application to make sure it performs as expected.
-Python micro-benchmarks is therefore a benchmarking framework for the Python programming language that allows you to create your benchmarks for your code. 
+Python micro-benchmarks is therefore a benchmarking framework for the Python programming language that allows you to create your benchmarks for your code. The scope of what you want to encompass within your benchmark and how you want to define it is completely up to the user of this framework.
+But the main goal of a benchmark is to stress your logic with a synthetic workload and collect measurements about how well it is performing.
+
+It is recommended however to keep a majority of your benchmark test runs within a short duration so you will be provided with some performance feedback faster and more often this makes debugging problems more comfoterable. 
+Keeping your benchmarks relatively short in overall runtime will also allow making it relatively a bit easier to integrate alongside your functional unit tests within a CI/CD pipeline.
 
 ## What is possible with this framework?
 
