@@ -21,6 +21,7 @@ Keeping your benchmarks relatively short in overall runtime will also allow maki
 ## What is possible with this framework?
 
 Within this framework, you can create, compare, analyze, save, and visualize the performance of your code in an automated way by integrating it into a unit test framework.
-Giving you the option to have an automated self-defined "performance test" of your performance-critical parts of the application you are developing. Allowing you to spot performance degradations more early within the software development life cycle. 
+Giving you the option to have an automated self-defined "performance test" of your performance-critical parts of the application you are developing. 
 
+Allowing you to spot performance degradations more early within the software development life cycle. 
 Helping you to deliver a more performant end product to your users. All of these options packed within this framework are documented within this wiki letting you start leveraging the aid of the performance benchmarks within the Python programming language.
