@@ -5,3 +5,11 @@
 
 ***
 
+## What is a micro Benchmark and what does the framework have to do with it?
+
+A microbenchmark is an act of testing the performance of a framework, algorithm, routine, or application to make sure it performs as expected.
+Python micro-benchmarks is therefore a benchmarking framework for the Python programming language that allows you to create your own benchmarks for your own code. Within this framework, you can then create, compare, analyze, save, and visualize the performance of your code in an automated way.
+Giving you the options to have an automated self-defined "performance test" of performance-critical parts of your application allows you to spot performance degradations more early within the software development life cycle allowing you to deliver a more performant end product to your users.
+
+
+
