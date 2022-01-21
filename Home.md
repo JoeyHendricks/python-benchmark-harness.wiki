@@ -5,7 +5,7 @@
 
 ***
 
-## What is a micro Benchmark and what does the framework have to do with it?
+## What is a micro-benchmark and what does this framework have to do with it?
 
 A [microbenchmark](https://link.springer.com/referenceworkentry/10.1007%2F978-3-319-77525-8_111#:~:text=Definitions,operations%2C%20bandwidth%2C%20or%20latency.) 
 is an act of testing the performance of a framework, algorithm, routine, or application to make sure it performs as expected.
