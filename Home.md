@@ -1,3 +1,5 @@
+![The project logo](https://github.com/JoeyHendricks/python-micro-benchmarks/blob/master/media/images/banner-wide-with-text.jpeg?raw=true)
+
 ## What is a micro-benchmark and what does this framework have to do with it?
 
 A [microbenchmark](https://link.springer.com/referenceworkentry/10.1007%2F978-3-319-77525-8_111#:~:text=Definitions,operations%2C%20bandwidth%2C%20or%20latency.) 
