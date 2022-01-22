@@ -1,4 +1,4 @@
-## non-intrusive profiling
+## Non-intrusive profiling
 
-## intrusive profiling 
+## Intrusive profiling 
 
