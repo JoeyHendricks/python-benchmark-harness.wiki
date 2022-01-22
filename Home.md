@@ -8,7 +8,7 @@
 </p>
 <!-- HEADER -->
 
-## What is a micro-benchmark?
+## What is a micro benchmark?
 
 A [microbenchmark](https://link.springer.com/referenceworkentry/10.1007%2F978-3-319-77525-8_111#:~:text=Definitions,operations%2C%20bandwidth%2C%20or%20latency.) 
 is an act of testing the performance of a framework, algorithm, routine, or application to make sure it performs as expected.
