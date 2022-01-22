@@ -1,1 +1,1 @@
-If you run into any trouble then please open up an issue.
+The project and the documentation are a work in progress if you run into any trouble then please open up an issue.
