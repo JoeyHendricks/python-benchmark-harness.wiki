@@ -4,4 +4,4 @@
     <a href="https://github.com/JoeyHendricks/python-micro-benchmarks/discussions">Discussions</a> -
     <a href="https://github.com/JoeyHendricks/python-micro-benchmarks/wiki">Documentation</a>
 </p>
-The project and the documentation are a work in progress if you run into any trouble then please open up an issue.
+<p align="center">The project and the documentation are a work in progress if you run into any trouble then please open up an issue.</p>
