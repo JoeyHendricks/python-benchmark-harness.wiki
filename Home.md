@@ -24,7 +24,7 @@ Giving you the option to have an automated self-defined "performance test" of yo
 Allowing you to spot performance degradations more early within the software development life cycle. 
 Helping you to deliver a more performant end product to your users. All of these options packed within this framework are documented within this wiki letting you start leveraging the aid of the performance benchmarks within the Python programming language.
 
-## Installation
+## Getting Started
 
 ### Installing an official release
 
@@ -55,4 +55,21 @@ To check that **python-micro-benchmarks** has been properly installed, type pyth
 1.0.1
 ```
 
+### Understanding the benchmark object
+
+The micro-benchmark object is an overarching control scheme for **controlling both the non-intrusive and intrusive benchmarking/profiling efforts**. It is used to define test metadata, access raw test results, and execute non-intrusive benchmarks. It is possible to import this object from the package the following way: ``` from Benchmarking import micro_benchmark as mb ```. Once imported it is possible to start accessing the properties to define your benchmarking test case and run your own custom benchmarks that are automatically profiled and stored in a database. 
+
+Consider the following graphic it displays a high-level overview of what relevant data can be accessed by an end-user:
+
+<!-- IMAGE-->
+![high level benchmarking object overview](https://github.com/JoeyHendricks/python-micro-benchmarks/blob/master/media/images/flowcharts/high-level/benchmarking-object-high-level-class-structure.jpg?raw=true)
+<!-- IMAGE-->
+
+With the above in mind using the benchmark object it is possible to execute two types of benchmarks that are defined and controlled in a similar way:
+
+- Non-intrusive benchmarks: These do not need any changes to your code and they can be defined by the use of a JSON template given to the *run* method of the benchmarking object. The benefit of this non-intrusive benchmark is that it can be more easily defined, maintained, and integrated into a unit test framework. Besides that managing benchmark meta like test-id and test case can be more easily managed from a more unit test approach to your benchmarks.
+
+- Intrusive benchmark: These require that the "collect_measurements" decorator is used on the method or function you wish to benchmark. This means for your benchmarks to work your target function needs to be instrumented, have a test case name defined, and the "enabled" boolean needs to be set to true so measurements will be collected otherwise your benchmark will fail. The main benefit of this decorator is that it provides even more flexibility to how you want to design your benchmark or what you want to benchmark. Besides that, it is useful for testing purposes it also provides extra within production as an extra logging tool that can be turned on when desired. It can provide you with extra performance measurement live from your production at the cost of more overhead.
+
+Both intrusive and non-intrusive benchmarking have their up and downsides however for most pre-production situations **it is would be recommended to use the non-intrusive method** as it is easier the use and maintain it also provides relatively the same value besides. In the subsequent sections, the non-intrusive method of benchmarking with this framework will be further explained.
 
