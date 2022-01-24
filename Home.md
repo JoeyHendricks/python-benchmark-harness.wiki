@@ -69,7 +69,12 @@ With the above in mind using the benchmark object it is possible to execute two 
 
 - Non-intrusive benchmarks: These do not need any changes to your code and they can be defined by the use of a JSON template given to the *run* method of the benchmarking object. The benefit of this non-intrusive benchmark is that it can be more easily defined, maintained, and integrated into a unit test framework. Besides that managing benchmark meta like test-id and test case can be more easily managed from a more unit test approach to your benchmarks.
 
-- Intrusive benchmark: These require that the "collect_measurements" decorator is used on the method or function you wish to benchmark. This means for your benchmarks to work your target function needs to be instrumented, have a test case name defined, and the "enabled" boolean needs to be set to true so measurements will be collected otherwise your benchmark will fail. The main benefit of this decorator is that it provides even more flexibility to how you want to design your benchmark or what you want to benchmark. Besides that, it is useful for testing purposes it also provides extra within production as an extra logging tool that can be turned on when desired. It can provide you with extra performance measurement live from your production at the cost of more overhead.
+- Intrusive benchmark: These require that the "collect_measurements" decorator is used on the method or function you wish to benchmark. This means for your benchmarks to work your target function needs to be instrumented, have a test case name defined, and the "enabled" boolean needs to be set to true so measurements will be collected otherwise your benchmark will fail. 
+
+   The main benefit of this decorator is that it provides even more flexibility to how you want to design your benchmark or what you want to benchmark. 
+   Besides that, it is useful for testing purposes it also provides an extra layer of logging within production as an extra logging tool that can be 
+   turned on when desired. This in term will add some additional overhead to determine if this acceptable is, a balancing game that would need to be 
+   carefully weighted.
 
 Both intrusive and non-intrusive benchmarking have their up and downsides however for most pre-production situations **it is would be recommended to use the non-intrusive method** as it is easier the use and maintain it also provides relatively the same value besides. In the subsequent sections, the non-intrusive method of benchmarking with this framework will be further explained.
 
