@@ -65,7 +65,7 @@ Consider the following graphic it displays a high-level overview of what relevan
 ![high level benchmarking object overview](https://github.com/JoeyHendricks/python-micro-benchmarks/blob/master/media/images/flowcharts/high-level/benchmarking-object-high-level-class-structure.jpg?raw=true)
 <!-- IMAGE-->
 
-With the above in mind using the benchmark object it is possible to execute two types of benchmarks that are defined and controlled in a similar way:
+With the above in mind using the benchmark object it is possible to execute two types of benchmarks that are defined and controlled in a similar way within the benchmarking object:
 
 - Non-intrusive benchmarks: These do not need any changes to your code and they can be defined by the use of a JSON template given to the *run* method of the benchmarking object. The benefit of this non-intrusive benchmark is that it can be more easily defined, maintained, and integrated into a unit test framework. Besides that managing benchmark meta like test-id and test case can be more easily managed from a more unit test approach to your benchmarks.
 
