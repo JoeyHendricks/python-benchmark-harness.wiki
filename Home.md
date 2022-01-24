@@ -74,7 +74,7 @@ With the above in mind using the benchmark object it is possible to execute two 
    The main benefit of this decorator is that it provides even more flexibility to how you want to design your benchmark or what you want to benchmark. 
    Besides that, it is useful for testing purposes it also provides an extra layer of logging within production as an extra logging tool that can be 
    turned on when desired. This in term will add some additional overhead to determine if this acceptable is, a balancing game that would need to be 
-   carefully weighted.
+   carefully weighed.
 
-Both intrusive and non-intrusive benchmarking have their up and downsides however for most pre-production situations **it is would be recommended to use the non-intrusive method** as it is easier the use and maintain it also provides relatively the same value besides. In the subsequent sections, the non-intrusive method of benchmarking with this framework will be further explained.
+Both intrusive and non-intrusive benchmarking have them up and downsides however for most pre-production situations **it is would be recommended to use the non-intrusive method** as it is easier the use and to maintain it also provides relatively the same value besides. In the subsequent sections, the non-intrusive method of benchmarking with this framework will be further explained.
 
