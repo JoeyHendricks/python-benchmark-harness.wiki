@@ -78,5 +78,9 @@ With the above in mind using the benchmark object it is possible to execute two 
 
 Both intrusive and non-intrusive benchmarking have them up and downsides however for most pre-production situations **it is would be recommended to use the non-intrusive method** as it is easier the use and to maintain it also provides relatively the same value besides. In the subsequent sections, the non-intrusive method of benchmarking with this framework will be further explained.
 
+### Understanding the regression algorithm
+
+It is possible to automatically detect regression while comparing two benchmarks with each other this is done ---
+
 ## Non-intrusive benchmarking
 
